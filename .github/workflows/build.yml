@@ -45,7 +45,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: '1.24'
+          go-version: '1.27'
       - name: Make Linux build dir
         run: mkdir -p linux_build/amd64 linux_build/arm64 linux_build/arm
       - name: Build Linux amd64
