@@ -57,6 +57,6 @@ jobs:
       - name: Archive Linux
         run: tar -czvf mgw-module-validator-${{ github.ref_name }}-linux.tar.gz LICENSE README.md -C linux_build amd64 arm arm64
       - name: Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: mgw-module-validator-${{ github.ref_name }}-linux.tar.gz
